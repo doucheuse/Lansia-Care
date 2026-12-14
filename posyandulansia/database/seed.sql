@@ -2,16 +2,16 @@
 USE `lansia_care`;
 
 SET FOREIGN_KEY_CHECKS = 0;
-TRUNCATE TABLE `konfirmasi_kehadiran`;
-TRUNCATE TABLE `question_logs`;
-TRUNCATE TABLE `health_records`;
-TRUNCATE TABLE `announcements`;
-TRUNCATE TABLE `jadwal_posyandu`;
-TRUNCATE TABLE `posyandu_knowledge`;
-TRUNCATE TABLE `kontak_layanan`;
-TRUNCATE TABLE `layanan_meja`;
-TRUNCATE TABLE `users`;
-TRUNCATE TABLE `lansia_profiles`;
+DELETE FROM `konfirmasi_kehadiran`;
+DELETE FROM `question_logs`;
+DELETE FROM `health_records`;
+DELETE FROM `announcements`;
+DELETE FROM `jadwal_posyandu`;
+DELETE FROM `posyandu_knowledge`;
+DELETE FROM `kontak_layanan`;
+DELETE FROM `layanan_meja`;
+DELETE FROM `users`;
+DELETE FROM `lansia_profiles`;
 SET FOREIGN_KEY_CHECKS = 1;
 
 -- 1. Profil Warga Lansia (untuk Catatan Sehatku / KMS Digital)
