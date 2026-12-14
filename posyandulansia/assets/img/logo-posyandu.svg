@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="Logo Lansia Care Posyandu Bausasran">
+  <rect width="64" height="64" rx="14" fill="#4B6B5A"/>
+  <path d="M32 16C24.8 16 19 21.8 19 29C19 39.5 32 49 32 49C32 49 45 39.5 45 29C45 21.8 39.2 16 32 16Z" fill="#E4ECE7"/>
+  <path d="M32 23V35M26 29H38" stroke="#4B6B5A" stroke-width="3.6" stroke-linecap="round"/>
+  <circle cx="48" cy="18" r="5" fill="#FDF3E3"/>
+</svg>
