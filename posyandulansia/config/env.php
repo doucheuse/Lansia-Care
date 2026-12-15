@@ -83,6 +83,15 @@ if (!defined('DB_PASS')) {
 if (!defined('DB_CHARSET')) {
     define('DB_CHARSET', $envGet('DB_CHARSET', 'utf8mb4'));
 }
-
+// Konfigurasi Gemini AI untuk Asisten Tanya-Jawab
+if (!defined('GEMINI_API_KEY')) {
+    define('GEMINI_API_KEY', $envGet('GEMINI_API_KEY', ''));
+}
+if (!defined('GEMINI_MODEL')) {
+    define('GEMINI_MODEL', $envGet('GEMINI_MODEL', 'gemini-3.5-flash-lite'));
+}
+if (!defined('GEMINI_API_TIMEOUT')) {
+    define('GEMINI_API_TIMEOUT', 15);
+}
 // Zona waktu lokal Yogyakarta (WIB)
 date_default_timezone_set('Asia/Jakarta');
